@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Noto Serif TC", "Songti TC", "PMingLiU", Georgia, serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #071110;
+    color: #eef3f5;
+    font-family: "Noto Serif TC", "Songti TC", "PMingLiU", Georgia, serif;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+
+  textarea,
+  input {
+    -webkit-user-select: text;
+    user-select: text;
+  }
+}
+
+@keyframes gentleShake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  75% { transform: translateX(4px); }
+}
+
+.animate-gentle-shake {
+  animation: gentleShake 0.25s ease;
+}
+
+.flip-card-stage {
+  perspective: 900px;
+}
+
+.flip-card-inner {
+  transform-style: preserve-3d;
+  transition: transform 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.flip-card-inner.flipped {
+  transform: rotateY(180deg);
+}
+
+.flip-face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flip-front {
+  transform: rotateY(180deg);
+}
+
+/* Custom subtle scrollbars for modals */
+.ink-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.ink-scroll::-webkit-scrollbar-track {
+  background: rgba(7, 15, 16, 0.3);
+}
+.ink-scroll::-webkit-scrollbar-thumb {
+  background: rgba(226, 240, 255, 0.22);
+  border-radius: 3px;
+}

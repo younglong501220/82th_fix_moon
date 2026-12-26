@@ -1,0 +1,6 @@
+{
+  "name": "八萬二千戶",
+  "description": "基於 Three.js 的 3D 敘事解謎冒險遊戲：包含序章〈空椅子〉與全 54 關修月之旅。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
